@@ -75,3 +75,6 @@ G04 security/identity and Core continuity are candidate next missions for TRUST 
 
 ## SI-MH-0108 — TRUST X02 initial candidate comparison
 - Approved isolated C1/C2 lab variants and test-only methods; C0 unchanged. CI pending; full X02 gate not achieved. No MCP/LEARN/runtime/deployment edits. [Implementation](../research/SI_MH_0108_SEC_R2_X02_CANDIDATE_IMPLEMENTATION.md).
+
+## SI-MH-0109 — TRUST X02 evidence
+- Full CI green, stale snapshot counterexample retained. X02 partial; next containment research, no MCP/LEARN. [Evidence](../research/SI_MH_0109_SEC_R2_X02_INITIAL_OBSERVED_EVIDENCE.md).

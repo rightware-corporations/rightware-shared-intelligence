@@ -1,6 +1,6 @@
 # RIGHTWARE Shared Intelligence — CURRENT HANDOFF
 
-**Refreshed:** 2026-11-24 (Africa/Maputo); checkpoint SI-MH-0108 · **Source of historical truth:** [HANDOFF_MASTER.md](HANDOFF_MASTER.md) · **Policy:** [HANDOFF_POLICY.md](HANDOFF_POLICY.md)
+**Refreshed:** 2026-11-24 (Africa/Maputo); checkpoint SI-MH-0109 · **Source of historical truth:** [HANDOFF_MASTER.md](HANDOFF_MASTER.md) · **Policy:** [HANDOFF_POLICY.md](HANDOFF_POLICY.md)
 
 ## SIC document registry (SI-MH-0072)
 - [Dossier SIC](SIC_SHARED_INTELLIGENCE_CORE/README.md): cronologia, recovery, 40 ficheiros Git existentes verificados, 10 referências externas por SHA, scorecards e custódia. **Não** é nova autoridade além de CURRENT/MASTER. A chave privada, os ZIPs Kaggle brutos e o gold plaintext continuam fora do Git público.
@@ -656,4 +656,8 @@
 ## SI-MH-0108 — TRUST SEC-R2-X02 authorized initial candidate comparison (CI PENDING)
 - Base `develop@de755f631dcdb0943befa26386d57a4b892faaf0`, operator approved SI-MH-0107. [Implementation and limits](research/SI_MH_0108_SEC_R2_X02_CANDIDATE_IMPLEMENTATION.md). Separate disposable C1/C2 schemas and restricted roles, persistent lifecycle/generation/NOLOGIN/session containment; C2 persistent release permits and controlled local byte sink. C0 preserved, two added test methods, 34 A2 expected. No operational changes.
 - Partial X02 coverage: positive, revocation, selective scope, old MVCC session observation, replay/regrant, uncertain-delivery simulation, integrity. Actual process death/outage, exhaustive barriers, mutation and performance benchmark NOT_RUN. Trusted bootstrap only; no production broker or full gate claim. CI PENDING; inspect exact results. LEARN, main, MCP, runtime/migrations/workflow and original G04/E1 gates unchanged. Both handoffs updated.
+
+## SI-MH-0109 — TRUST SEC-R2-X02 observed evidence (PARTIAL)
+- Recorded 2026-12-04; execution 2026-11-24, `develop@3617e85b19ea530b532805ec912ec44c679d1024`, CI 45443794055 all four jobs SUCCESS: 356 Core, 98 A1, 34 A2 (7.383s), browser and integration PASS. [Evidence](research/SI_MH_0109_SEC_R2_X02_INITIAL_OBSERVED_EVIDENCE.md). Prior evidence publication blocked by call limit, now reconciled.
+- Both candidates deny new signed/fresh login/existing fresh transaction, but old REPEATABLE READ snapshot ALLOW. C1 buffered release; C2 reserved cancellation/containment, R1 blocked on uncertain release, replay denied. 253.100ms single sample, not SLA. Full X02 gate NOT ACHIEVED. Docs only; C0/X01, Core, migrations, MCP, LEARN/main unchanged. Next X02B isolation/containment; no production. Both handoffs updated.
 

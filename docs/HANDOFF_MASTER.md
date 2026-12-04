@@ -1419,6 +1419,12 @@ NEXT: observe new exact Actions logs for 283 tests and E1.1 runner plus R2/G01/M
 
 ---
 
+## SI-MH-0109 — TRUST SEC-R2-X02 observed evidence (PARTIAL)
+- Recorded 2026-12-04; execution 2026-11-24, `develop@3617e85b19ea530b532805ec912ec44c679d1024`, CI 45443794055 all four jobs SUCCESS: 356 Core, 98 A1, 34 A2 (7.383s), browser and integration PASS. [Evidence](research/SI_MH_0109_SEC_R2_X02_INITIAL_OBSERVED_EVIDENCE.md). Prior evidence publication blocked by call limit, now reconciled.
+- Both candidates deny new signed/fresh login/existing fresh transaction, but old REPEATABLE READ snapshot ALLOW. C1 buffered release; C2 reserved cancellation/containment, R1 blocked on uncertain release, replay denied. 253.100ms single sample, not SLA. Full X02 gate NOT ACHIEVED. Docs only; C0/X01, Core, migrations, MCP, LEARN/main unchanged. Next X02B isolation/containment; no production. Both handoffs updated.
+
+---
+
 ## Modelo para cada NOVA entrada
 ### SI-MH-XXXX — [WORK / checkpoint]
 - Data UTC e Africa/Maputo; estado declarado: DECISÃO, PROPOSTA, IMPLEMENTADO, VALIDADO, FALHOU ou BLOQUEADO.
