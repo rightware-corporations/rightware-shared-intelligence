@@ -1,6 +1,6 @@
 # RIGHTWARE Shared Intelligence — CURRENT HANDOFF
 
-**Refreshed:** 2026-11-24 (Africa/Maputo); checkpoint SI-MH-0113 · **Source of historical truth:** [HANDOFF_MASTER.md](HANDOFF_MASTER.md) · **Policy:** [HANDOFF_POLICY.md](HANDOFF_POLICY.md)
+**Refreshed:** 2026-11-24 (Africa/Maputo); checkpoint SI-MH-0114 · **Source of historical truth:** [HANDOFF_MASTER.md](HANDOFF_MASTER.md) · **Policy:** [HANDOFF_POLICY.md](HANDOFF_POLICY.md)
 
 ## SIC document registry (SI-MH-0072)
 - [Dossier SIC](SIC_SHARED_INTELLIGENCE_CORE/README.md): cronologia, recovery, 40 ficheiros Git existentes verificados, 10 referências externas por SHA, scorecards e custódia. **Não** é nova autoridade além de CURRENT/MASTER. A chave privada, os ZIPs Kaggle brutos e o gold plaintext continuam fora do Git público.
@@ -676,4 +676,8 @@
 ## SI-MH-0113 — TRUST X02C observed evidence (PARTIAL)
 - Executed `develop@12f161e1e5abc21cdb44e87509a947e64697d55c`, CI 47310085388, A2 job 144962908018 SUCCESS, PostgreSQL 16.16, 42/42 in 14.158s. [Evidence](research/SI_MH_0113_SEC_R2_X02C_OBSERVED_EVIDENCE.md). Three actual worker kills (-9), one normal exit; cancellation before/uncommitted sink (0 bytes), delivered after commit/normal (18 bytes each), one receipt each. New admission, premature R1 and replay denied, missing sink blocked, retry idempotent, unrelated/integrity PASS. Local trusted supervisor/SQLite sink only; injected cross-store interruption not actual supervisor crash. Full X02 gate NOT ACHIEVED.
 - g04-a2-real-postgres-isolation 144962908018 completed/success; real-mcp-mem0 144962908303 in_progress/PENDING; synthetic-signed-credentials 144962908354 completed/success; e1-04-offline-browser-smoke 144962908488 completed/success. No operational changes, MCP/LEARN/main unchanged; original G04/E1 gates unchanged. Next buffered cursor/scope-level containment and remaining acceptance gaps; no production. Both handoffs updated.
+
+## SI-MH-0114 — TRUST X02D scope and buffered data (CI PENDING)
+- Base `develop@71e2d4903e67a93d730f1bc47df83c7dae44106f`. CI 47310085388/47310375953 all jobs SUCCESS, 356 Core/98 A1/42 A2 each; X02C replicated. [Protocol](research/SI_MH_0114_SEC_R2_X02D_SCOPE_BUFFER_PROTOCOL.md). Four isolated candidate tests: holdable cursor/client buffer observation, exact resource epoch/cancellation, independent release barrier, uncertain scope containment. 46 expected A2, actual CI pending.
+- Conservative scope R1 waits for all principal DB sessions plus target permits; unrelated grant remains active, no automatic session kill. No durable X02C integration or full scope guarantee. C0/X01/X02/B/C, Core/migrations/workflow/MCP/LEARN/main unchanged; original gates unchanged. Both handoffs updated.
 

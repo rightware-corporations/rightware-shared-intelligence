@@ -1449,6 +1449,12 @@ NEXT: observe new exact Actions logs for 283 tests and E1.1 runner plus R2/G01/M
 
 ---
 
+## SI-MH-0114 — TRUST X02D scope and buffered data (CI PENDING)
+- Base `develop@71e2d4903e67a93d730f1bc47df83c7dae44106f`. CI 47310085388/47310375953 all jobs SUCCESS, 356 Core/98 A1/42 A2 each; X02C replicated. [Protocol](research/SI_MH_0114_SEC_R2_X02D_SCOPE_BUFFER_PROTOCOL.md). Four isolated candidate tests: holdable cursor/client buffer observation, exact resource epoch/cancellation, independent release barrier, uncertain scope containment. 46 expected A2, actual CI pending.
+- Conservative scope R1 waits for all principal DB sessions plus target permits; unrelated grant remains active, no automatic session kill. No durable X02C integration or full scope guarantee. C0/X01/X02/B/C, Core/migrations/workflow/MCP/LEARN/main unchanged; original gates unchanged. Both handoffs updated.
+
+---
+
 ## Modelo para cada NOVA entrada
 ### SI-MH-XXXX — [WORK / checkpoint]
 - Data UTC e Africa/Maputo; estado declarado: DECISÃO, PROPOSTA, IMPLEMENTADO, VALIDADO, FALHOU ou BLOQUEADO.

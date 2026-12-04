@@ -502,6 +502,22 @@ class DatabaseIsolation(unittest.TestCase):
         from sec_r2_x02c import crash_experiment
         crash_experiment(self,"normal")
 
+    def test_43_sec_r2_x02d_cursor_buffer(self):
+        from sec_r2_x02d import cursor_experiment
+        cursor_experiment(self)
+
+    def test_44_sec_r2_x02d_scope_revocation(self):
+        from sec_r2_x02d import scope_experiment
+        scope_experiment(self)
+
+    def test_45_sec_r2_x02d_scope_race(self):
+        from sec_r2_x02d import race_experiment
+        race_experiment(self)
+
+    def test_46_sec_r2_x02d_uncertain_scope(self):
+        from sec_r2_x02d import unknown_experiment
+        unknown_experiment(self)
+
 
 if __name__=="__main__":
     unittest.main(verbosity=2)

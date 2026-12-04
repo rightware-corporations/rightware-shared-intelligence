@@ -90,3 +90,6 @@ G04 security/identity and Core continuity are candidate next missions for TRUST 
 
 ## SI-MH-0113 — TRUST X02C evidence
 - 42 A2 PASS, four observed local recovery cases, three actual worker kills. Full X02 remains open. [Evidence](../research/SI_MH_0113_SEC_R2_X02C_OBSERVED_EVIDENCE.md). No MCP or LEARN changes.
+
+## SI-MH-0114 — TRUST X02D
+- Four new isolated scope/buffer experiments; CI pending. No MCP or LEARN changes. [Protocol](../research/SI_MH_0114_SEC_R2_X02D_SCOPE_BUFFER_PROTOCOL.md).
