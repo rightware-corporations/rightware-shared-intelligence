@@ -93,3 +93,6 @@ G04 security/identity and Core continuity are candidate next missions for TRUST 
 
 ## SI-MH-0114 — TRUST X02D
 - Four new isolated scope/buffer experiments; CI pending. No MCP or LEARN changes. [Protocol](../research/SI_MH_0114_SEC_R2_X02D_SCOPE_BUFFER_PROTOCOL.md).
+
+## SI-MH-0115 — TRUST X02D evidence
+- 46 A2 PASS; retained cursor boundary reproduced, scope containment and unrelated read controls verified. Full X02 remains open. [Evidence](../research/SI_MH_0115_SEC_R2_X02D_OBSERVED_EVIDENCE.md). No MCP or LEARN changes.

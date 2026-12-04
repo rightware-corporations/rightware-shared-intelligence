@@ -1,6 +1,6 @@
 # RIGHTWARE Shared Intelligence — CURRENT HANDOFF
 
-**Refreshed:** 2026-11-24 (Africa/Maputo); checkpoint SI-MH-0114 · **Source of historical truth:** [HANDOFF_MASTER.md](HANDOFF_MASTER.md) · **Policy:** [HANDOFF_POLICY.md](HANDOFF_POLICY.md)
+**Refreshed:** 2026-11-24 (Africa/Maputo); checkpoint SI-MH-0115 · **Source of historical truth:** [HANDOFF_MASTER.md](HANDOFF_MASTER.md) · **Policy:** [HANDOFF_POLICY.md](HANDOFF_POLICY.md)
 
 ## SIC document registry (SI-MH-0072)
 - [Dossier SIC](SIC_SHARED_INTELLIGENCE_CORE/README.md): cronologia, recovery, 40 ficheiros Git existentes verificados, 10 referências externas por SHA, scorecards e custódia. **Não** é nova autoridade além de CURRENT/MASTER. A chave privada, os ZIPs Kaggle brutos e o gold plaintext continuam fora do Git público.
@@ -680,4 +680,8 @@
 ## SI-MH-0114 — TRUST X02D scope and buffered data (CI PENDING)
 - Base `develop@71e2d4903e67a93d730f1bc47df83c7dae44106f`. CI 47310085388/47310375953 all jobs SUCCESS, 356 Core/98 A1/42 A2 each; X02C replicated. [Protocol](research/SI_MH_0114_SEC_R2_X02D_SCOPE_BUFFER_PROTOCOL.md). Four isolated candidate tests: holdable cursor/client buffer observation, exact resource epoch/cancellation, independent release barrier, uncertain scope containment. 46 expected A2, actual CI pending.
 - Conservative scope R1 waits for all principal DB sessions plus target permits; unrelated grant remains active, no automatic session kill. No durable X02C integration or full scope guarantee. C0/X01/X02/B/C, Core/migrations/workflow/MCP/LEARN/main unchanged; original gates unchanged. Both handoffs updated.
+
+## SI-MH-0115 — TRUST X02D observed evidence (PARTIAL)
+- Executed `develop@0c4b052c7442b2fe269ed5aeeeb8e9e7a62f62d6`, CI 47311675814, A2 job 144968355123 SUCCESS, PostgreSQL 16.16, 46/46 in 10.678s. [Evidence](research/SI_MH_0115_SEC_R2_X02D_OBSERVED_EVIDENCE.md). Holdable cursor/client buffer retained old data after scope R0, fresh target denied and unrelated memory allowed. R1 waits for direct session closure; exact scope cancellation, regrant epoch, independent release ordering and uncertain-scope fail-closed verified. 7.445 ms single sample, not SLA. Full X02 gate NOT ACHIEVED.
+- real-mcp-mem0 144968354859 in_progress/PENDING; synthetic-signed-credentials 144968354997 completed/success; e1-04-offline-browser-smoke 144968355021 completed/success; g04-a2-real-postgres-isolation 144968355123 completed/success. Scope fixture uses volatile sink and conservatively waits for all principal DB sessions; no integrated X02C durable scope recovery or auth-in-progress race proof. No operational changes, MCP/LEARN/main unchanged. Next consolidate acceptance matrix and test bounded integrated candidate; no production. Both handoffs updated.
 

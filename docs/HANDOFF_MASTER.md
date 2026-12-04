@@ -1455,6 +1455,12 @@ NEXT: observe new exact Actions logs for 283 tests and E1.1 runner plus R2/G01/M
 
 ---
 
+## SI-MH-0115 — TRUST X02D observed evidence (PARTIAL)
+- Executed `develop@0c4b052c7442b2fe269ed5aeeeb8e9e7a62f62d6`, CI 47311675814, A2 job 144968355123 SUCCESS, PostgreSQL 16.16, 46/46 in 10.678s. [Evidence](research/SI_MH_0115_SEC_R2_X02D_OBSERVED_EVIDENCE.md). Holdable cursor/client buffer retained old data after scope R0, fresh target denied and unrelated memory allowed. R1 waits for direct session closure; exact scope cancellation, regrant epoch, independent release ordering and uncertain-scope fail-closed verified. 7.445 ms single sample, not SLA. Full X02 gate NOT ACHIEVED.
+- real-mcp-mem0 144968354859 in_progress/PENDING; synthetic-signed-credentials 144968354997 completed/success; e1-04-offline-browser-smoke 144968355021 completed/success; g04-a2-real-postgres-isolation 144968355123 completed/success. Scope fixture uses volatile sink and conservatively waits for all principal DB sessions; no integrated X02C durable scope recovery or auth-in-progress race proof. No operational changes, MCP/LEARN/main unchanged. Next consolidate acceptance matrix and test bounded integrated candidate; no production. Both handoffs updated.
+
+---
+
 ## Modelo para cada NOVA entrada
 ### SI-MH-XXXX — [WORK / checkpoint]
 - Data UTC e Africa/Maputo; estado declarado: DECISÃO, PROPOSTA, IMPLEMENTADO, VALIDADO, FALHOU ou BLOQUEADO.
