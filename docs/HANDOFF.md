@@ -1,6 +1,6 @@
 # RIGHTWARE Shared Intelligence — CURRENT HANDOFF
 
-**Refreshed:** 2026-11-24 (Africa/Maputo); checkpoint SI-MH-0110 · **Source of historical truth:** [HANDOFF_MASTER.md](HANDOFF_MASTER.md) · **Policy:** [HANDOFF_POLICY.md](HANDOFF_POLICY.md)
+**Refreshed:** 2026-11-24 (Africa/Maputo); checkpoint SI-MH-0111 · **Source of historical truth:** [HANDOFF_MASTER.md](HANDOFF_MASTER.md) · **Policy:** [HANDOFF_POLICY.md](HANDOFF_POLICY.md)
 
 ## SIC document registry (SI-MH-0072)
 - [Dossier SIC](SIC_SHARED_INTELLIGENCE_CORE/README.md): cronologia, recovery, 40 ficheiros Git existentes verificados, 10 referências externas por SHA, scorecards e custódia. **Não** é nova autoridade além de CURRENT/MASTER. A chave privada, os ZIPs Kaggle brutos e o gold plaintext continuam fora do Git público.
@@ -664,4 +664,8 @@
 ## SI-MH-0110 — TRUST X02B isolation/containment candidate (CI PENDING)
 - Base `develop@429b1825102d3492a9aad0198eb681d2bdaa7894`. Operator requested continuation within approved X02. [Protocol](research/SI_MH_0110_SEC_R2_X02B_ISOLATION_CONTAINMENT_PROTOCOL.md). Four independent disposable candidate schemas: restrictive READ COMMITTED-only RLS, separate omitted-policy mutant, independent-connection release barrier and real lock timeout/closed connection. 4 new tests, 38 A2 expected; actual results pending. No C0/X01/C1/C2 enforcement changes, no workflow, runtime, migrations, MCP, main or LEARN edits.
 - Partial experiment only; process death/cluster outage/cursor and exhaustive tests remain NOT_RUN; no full security gate or SLA. Original G04/E1 gates unchanged. Next verify exact CI and record actual evidence. Both handoffs updated.
+
+## SI-MH-0111 — TRUST X02B observed evidence (PARTIAL)
+- Executed `develop@4a90774ee54cd249aa0a4fe2a62b600e8e906bd2`, CI 47308731246, A2 job 144958295508 SUCCESS, PostgreSQL 16.16, 38/38 in 8.940s. [Evidence](research/SI_MH_0111_SEC_R2_X02B_OBSERVED_EVIDENCE.md). Restrictive isolation predicate blocks three non-RC modes; old RC transaction's new statement after R0 denied; omitted-policy mutant detected. Independent-connection admitted-release barrier, no premature R1/replay; actual lock timeout and closed connection fail closed. Individual timings only. Full security gate NOT ACHIEVED.
+- real-mcp-mem0 144958294927 in_progress/PENDING; e1-04-offline-browser-smoke 144958295360 completed/success; synthetic-signed-credentials 144958295490 completed/success; g04-a2-real-postgres-isolation 144958295508 completed/success. C0/X01/C1/C2 preserved, no operational runtime/migration/MCP/workflow/LEARN/main changes. Pending actual process death/uncertain reconciliation, cursor and wider races, broader mutation/benchmark. No production approval; original G04/E1 gates unchanged. Both handoffs updated.
 

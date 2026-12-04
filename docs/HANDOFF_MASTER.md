@@ -1431,6 +1431,12 @@ NEXT: observe new exact Actions logs for 283 tests and E1.1 runner plus R2/G01/M
 
 ---
 
+## SI-MH-0111 — TRUST X02B observed evidence (PARTIAL)
+- Executed `develop@4a90774ee54cd249aa0a4fe2a62b600e8e906bd2`, CI 47308731246, A2 job 144958295508 SUCCESS, PostgreSQL 16.16, 38/38 in 8.940s. [Evidence](research/SI_MH_0111_SEC_R2_X02B_OBSERVED_EVIDENCE.md). Restrictive isolation predicate blocks three non-RC modes; old RC transaction's new statement after R0 denied; omitted-policy mutant detected. Independent-connection admitted-release barrier, no premature R1/replay; actual lock timeout and closed connection fail closed. Individual timings only. Full security gate NOT ACHIEVED.
+- real-mcp-mem0 144958294927 in_progress/PENDING; e1-04-offline-browser-smoke 144958295360 completed/success; synthetic-signed-credentials 144958295490 completed/success; g04-a2-real-postgres-isolation 144958295508 completed/success. C0/X01/C1/C2 preserved, no operational runtime/migration/MCP/workflow/LEARN/main changes. Pending actual process death/uncertain reconciliation, cursor and wider races, broader mutation/benchmark. No production approval; original G04/E1 gates unchanged. Both handoffs updated.
+
+---
+
 ## Modelo para cada NOVA entrada
 ### SI-MH-XXXX — [WORK / checkpoint]
 - Data UTC e Africa/Maputo; estado declarado: DECISÃO, PROPOSTA, IMPLEMENTADO, VALIDADO, FALHOU ou BLOQUEADO.

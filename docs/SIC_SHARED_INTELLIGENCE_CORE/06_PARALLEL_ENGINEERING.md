@@ -81,3 +81,6 @@ G04 security/identity and Core continuity are candidate next missions for TRUST 
 
 ## SI-MH-0110 — TRUST X02B candidate
 - Isolated additional tests only; CI pending, baseline preserved. [Protocol](../research/SI_MH_0110_SEC_R2_X02B_ISOLATION_CONTAINMENT_PROTOCOL.md).
+
+## SI-MH-0111 — TRUST X02B evidence
+- 38 A2 PASS, four additional experiments verified, full gate remains open. [Evidence](../research/SI_MH_0111_SEC_R2_X02B_OBSERVED_EVIDENCE.md). No MCP or LEARN changes.
