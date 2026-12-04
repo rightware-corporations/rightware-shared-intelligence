@@ -1425,6 +1425,12 @@ NEXT: observe new exact Actions logs for 283 tests and E1.1 runner plus R2/G01/M
 
 ---
 
+## SI-MH-0110 — TRUST X02B isolation/containment candidate (CI PENDING)
+- Base `develop@429b1825102d3492a9aad0198eb681d2bdaa7894`. Operator requested continuation within approved X02. [Protocol](research/SI_MH_0110_SEC_R2_X02B_ISOLATION_CONTAINMENT_PROTOCOL.md). Four independent disposable candidate schemas: restrictive READ COMMITTED-only RLS, separate omitted-policy mutant, independent-connection release barrier and real lock timeout/closed connection. 4 new tests, 38 A2 expected; actual results pending. No C0/X01/C1/C2 enforcement changes, no workflow, runtime, migrations, MCP, main or LEARN edits.
+- Partial experiment only; process death/cluster outage/cursor and exhaustive tests remain NOT_RUN; no full security gate or SLA. Original G04/E1 gates unchanged. Next verify exact CI and record actual evidence. Both handoffs updated.
+
+---
+
 ## Modelo para cada NOVA entrada
 ### SI-MH-XXXX — [WORK / checkpoint]
 - Data UTC e Africa/Maputo; estado declarado: DECISÃO, PROPOSTA, IMPLEMENTADO, VALIDADO, FALHOU ou BLOQUEADO.

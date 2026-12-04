@@ -470,6 +470,22 @@ class DatabaseIsolation(unittest.TestCase):
         from sec_r2_x02 import exercise
         exercise(self,"c2")
 
+    def test_35_sec_r2_x02b_isolation(self):
+        from sec_r2_x02b import isolation_experiment
+        isolation_experiment(self)
+
+    def test_36_sec_r2_x02b_mutation(self):
+        from sec_r2_x02b import mutation_experiment
+        mutation_experiment(self)
+
+    def test_37_sec_r2_x02b_concurrent_release(self):
+        from sec_r2_x02b import race_experiment
+        race_experiment(self)
+
+    def test_38_sec_r2_x02b_failure(self):
+        from sec_r2_x02b import failure_experiment
+        failure_experiment(self)
+
 
 if __name__=="__main__":
     unittest.main(verbosity=2)

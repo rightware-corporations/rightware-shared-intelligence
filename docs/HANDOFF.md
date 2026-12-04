@@ -1,6 +1,6 @@
 # RIGHTWARE Shared Intelligence — CURRENT HANDOFF
 
-**Refreshed:** 2026-11-24 (Africa/Maputo); checkpoint SI-MH-0109 · **Source of historical truth:** [HANDOFF_MASTER.md](HANDOFF_MASTER.md) · **Policy:** [HANDOFF_POLICY.md](HANDOFF_POLICY.md)
+**Refreshed:** 2026-11-24 (Africa/Maputo); checkpoint SI-MH-0110 · **Source of historical truth:** [HANDOFF_MASTER.md](HANDOFF_MASTER.md) · **Policy:** [HANDOFF_POLICY.md](HANDOFF_POLICY.md)
 
 ## SIC document registry (SI-MH-0072)
 - [Dossier SIC](SIC_SHARED_INTELLIGENCE_CORE/README.md): cronologia, recovery, 40 ficheiros Git existentes verificados, 10 referências externas por SHA, scorecards e custódia. **Não** é nova autoridade além de CURRENT/MASTER. A chave privada, os ZIPs Kaggle brutos e o gold plaintext continuam fora do Git público.
@@ -660,4 +660,8 @@
 ## SI-MH-0109 — TRUST SEC-R2-X02 observed evidence (PARTIAL)
 - Recorded 2026-12-04; execution 2026-11-24, `develop@3617e85b19ea530b532805ec912ec44c679d1024`, CI 45443794055 all four jobs SUCCESS: 356 Core, 98 A1, 34 A2 (7.383s), browser and integration PASS. [Evidence](research/SI_MH_0109_SEC_R2_X02_INITIAL_OBSERVED_EVIDENCE.md). Prior evidence publication blocked by call limit, now reconciled.
 - Both candidates deny new signed/fresh login/existing fresh transaction, but old REPEATABLE READ snapshot ALLOW. C1 buffered release; C2 reserved cancellation/containment, R1 blocked on uncertain release, replay denied. 253.100ms single sample, not SLA. Full X02 gate NOT ACHIEVED. Docs only; C0/X01, Core, migrations, MCP, LEARN/main unchanged. Next X02B isolation/containment; no production. Both handoffs updated.
+
+## SI-MH-0110 — TRUST X02B isolation/containment candidate (CI PENDING)
+- Base `develop@429b1825102d3492a9aad0198eb681d2bdaa7894`. Operator requested continuation within approved X02. [Protocol](research/SI_MH_0110_SEC_R2_X02B_ISOLATION_CONTAINMENT_PROTOCOL.md). Four independent disposable candidate schemas: restrictive READ COMMITTED-only RLS, separate omitted-policy mutant, independent-connection release barrier and real lock timeout/closed connection. 4 new tests, 38 A2 expected; actual results pending. No C0/X01/C1/C2 enforcement changes, no workflow, runtime, migrations, MCP, main or LEARN edits.
+- Partial experiment only; process death/cluster outage/cursor and exhaustive tests remain NOT_RUN; no full security gate or SLA. Original G04/E1 gates unchanged. Next verify exact CI and record actual evidence. Both handoffs updated.
 

@@ -78,3 +78,6 @@ G04 security/identity and Core continuity are candidate next missions for TRUST 
 
 ## SI-MH-0109 — TRUST X02 evidence
 - Full CI green, stale snapshot counterexample retained. X02 partial; next containment research, no MCP/LEARN. [Evidence](../research/SI_MH_0109_SEC_R2_X02_INITIAL_OBSERVED_EVIDENCE.md).
+
+## SI-MH-0110 — TRUST X02B candidate
+- Isolated additional tests only; CI pending, baseline preserved. [Protocol](../research/SI_MH_0110_SEC_R2_X02B_ISOLATION_CONTAINMENT_PROTOCOL.md).
