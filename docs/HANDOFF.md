@@ -1,6 +1,6 @@
 # RIGHTWARE Shared Intelligence — CURRENT HANDOFF
 
-**Refreshed:** 2026-11-24 (Africa/Maputo); checkpoint SI-MH-0111 · **Source of historical truth:** [HANDOFF_MASTER.md](HANDOFF_MASTER.md) · **Policy:** [HANDOFF_POLICY.md](HANDOFF_POLICY.md)
+**Refreshed:** 2026-11-24 (Africa/Maputo); checkpoint SI-MH-0112 · **Source of historical truth:** [HANDOFF_MASTER.md](HANDOFF_MASTER.md) · **Policy:** [HANDOFF_POLICY.md](HANDOFF_POLICY.md)
 
 ## SIC document registry (SI-MH-0072)
 - [Dossier SIC](SIC_SHARED_INTELLIGENCE_CORE/README.md): cronologia, recovery, 40 ficheiros Git existentes verificados, 10 referências externas por SHA, scorecards e custódia. **Não** é nova autoridade além de CURRENT/MASTER. A chave privada, os ZIPs Kaggle brutos e o gold plaintext continuam fora do Git público.
@@ -668,4 +668,8 @@
 ## SI-MH-0111 — TRUST X02B observed evidence (PARTIAL)
 - Executed `develop@4a90774ee54cd249aa0a4fe2a62b600e8e906bd2`, CI 47308731246, A2 job 144958295508 SUCCESS, PostgreSQL 16.16, 38/38 in 8.940s. [Evidence](research/SI_MH_0111_SEC_R2_X02B_OBSERVED_EVIDENCE.md). Restrictive isolation predicate blocks three non-RC modes; old RC transaction's new statement after R0 denied; omitted-policy mutant detected. Independent-connection admitted-release barrier, no premature R1/replay; actual lock timeout and closed connection fail closed. Individual timings only. Full security gate NOT ACHIEVED.
 - real-mcp-mem0 144958294927 in_progress/PENDING; e1-04-offline-browser-smoke 144958295360 completed/success; synthetic-signed-credentials 144958295490 completed/success; g04-a2-real-postgres-isolation 144958295508 completed/success. C0/X01/C1/C2 preserved, no operational runtime/migration/MCP/workflow/LEARN/main changes. Pending actual process death/uncertain reconciliation, cursor and wider races, broader mutation/benchmark. No production approval; original G04/E1 gates unchanged. Both handoffs updated.
+
+## SI-MH-0112 — TRUST X02C durable local delivery recovery (CI PENDING)
+- Base `develop@54ef5a06203f2bc17af318962811916f8e663261`. Prior CI 47308731246/47309009216 all four jobs SUCCESS (356 Core/98 A1/38 A2 each, browser/integration). [Protocol](research/SI_MH_0112_SEC_R2_X02C_CRASH_RECOVERY_PROTOCOL.md). Four separate disposable schemas; actual spawned worker with durable claim, separate exclusive SQLite receipt, confirmed child exit, reconciliation/cancellation seal, idempotent retry and fail-closed missing sink. Three real kill checkpoints plus normal exit control, 42 expected A2 tests. Actual execution pending.
+- Trusted supervisor/local synthetic sink only, no distributed exactly-once or actual supervisor crash recovery. No C0/X01/X02/X02B changes, workflow/runtime/migrations/MCP/LEARN/main unchanged. Full X02 gate open; original G04/E1 unchanged. Both handoffs updated.
 

@@ -486,6 +486,22 @@ class DatabaseIsolation(unittest.TestCase):
         from sec_r2_x02b import failure_experiment
         failure_experiment(self)
 
+    def test_39_sec_r2_x02c_crash_before_sink(self):
+        from sec_r2_x02c import crash_experiment
+        crash_experiment(self,"before")
+
+    def test_40_sec_r2_x02c_crash_uncommitted_sink(self):
+        from sec_r2_x02c import crash_experiment
+        crash_experiment(self,"during")
+
+    def test_41_sec_r2_x02c_crash_after_sink_commit(self):
+        from sec_r2_x02c import crash_experiment
+        crash_experiment(self,"after")
+
+    def test_42_sec_r2_x02c_normal_worker_exit(self):
+        from sec_r2_x02c import crash_experiment
+        crash_experiment(self,"normal")
+
 
 if __name__=="__main__":
     unittest.main(verbosity=2)

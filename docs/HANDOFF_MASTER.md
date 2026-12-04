@@ -1437,6 +1437,12 @@ NEXT: observe new exact Actions logs for 283 tests and E1.1 runner plus R2/G01/M
 
 ---
 
+## SI-MH-0112 — TRUST X02C durable local delivery recovery (CI PENDING)
+- Base `develop@54ef5a06203f2bc17af318962811916f8e663261`. Prior CI 47308731246/47309009216 all four jobs SUCCESS (356 Core/98 A1/38 A2 each, browser/integration). [Protocol](research/SI_MH_0112_SEC_R2_X02C_CRASH_RECOVERY_PROTOCOL.md). Four separate disposable schemas; actual spawned worker with durable claim, separate exclusive SQLite receipt, confirmed child exit, reconciliation/cancellation seal, idempotent retry and fail-closed missing sink. Three real kill checkpoints plus normal exit control, 42 expected A2 tests. Actual execution pending.
+- Trusted supervisor/local synthetic sink only, no distributed exactly-once or actual supervisor crash recovery. No C0/X01/X02/X02B changes, workflow/runtime/migrations/MCP/LEARN/main unchanged. Full X02 gate open; original G04/E1 unchanged. Both handoffs updated.
+
+---
+
 ## Modelo para cada NOVA entrada
 ### SI-MH-XXXX — [WORK / checkpoint]
 - Data UTC e Africa/Maputo; estado declarado: DECISÃO, PROPOSTA, IMPLEMENTADO, VALIDADO, FALHOU ou BLOQUEADO.
