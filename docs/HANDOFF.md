@@ -1,6 +1,6 @@
 # RIGHTWARE Shared Intelligence — CURRENT HANDOFF
 
-**Refreshed:** 2026-11-24 (Africa/Maputo); checkpoint SI-MH-0115 · **Source of historical truth:** [HANDOFF_MASTER.md](HANDOFF_MASTER.md) · **Policy:** [HANDOFF_POLICY.md](HANDOFF_POLICY.md)
+**Refreshed:** 2026-11-24 (Africa/Maputo); checkpoint SI-MH-0116 · **Source of historical truth:** [HANDOFF_MASTER.md](HANDOFF_MASTER.md) · **Policy:** [HANDOFF_POLICY.md](HANDOFF_POLICY.md)
 
 ## SIC document registry (SI-MH-0072)
 - [Dossier SIC](SIC_SHARED_INTELLIGENCE_CORE/README.md): cronologia, recovery, 40 ficheiros Git existentes verificados, 10 referências externas por SHA, scorecards e custódia. **Não** é nova autoridade além de CURRENT/MASTER. A chave privada, os ZIPs Kaggle brutos e o gold plaintext continuam fora do Git público.
@@ -684,4 +684,8 @@
 ## SI-MH-0115 — TRUST X02D observed evidence (PARTIAL)
 - Executed `develop@0c4b052c7442b2fe269ed5aeeeb8e9e7a62f62d6`, CI 47311675814, A2 job 144968355123 SUCCESS, PostgreSQL 16.16, 46/46 in 10.678s. [Evidence](research/SI_MH_0115_SEC_R2_X02D_OBSERVED_EVIDENCE.md). Holdable cursor/client buffer retained old data after scope R0, fresh target denied and unrelated memory allowed. R1 waits for direct session closure; exact scope cancellation, regrant epoch, independent release ordering and uncertain-scope fail-closed verified. 7.445 ms single sample, not SLA. Full X02 gate NOT ACHIEVED.
 - real-mcp-mem0 144968354859 in_progress/PENDING; synthetic-signed-credentials 144968354997 completed/success; e1-04-offline-browser-smoke 144968355021 completed/success; g04-a2-real-postgres-isolation 144968355123 completed/success. Scope fixture uses volatile sink and conservatively waits for all principal DB sessions; no integrated X02C durable scope recovery or auth-in-progress race proof. No operational changes, MCP/LEARN/main unchanged. Next consolidate acceptance matrix and test bounded integrated candidate; no production. Both handoffs updated.
+
+## SI-MH-0116 — TRUST X02E integrated scope and durable recovery (CI PENDING)
+- Base `develop@2f031e1b860f639a710e68c0c785dc85c0a1122e`, prior CI 47311675814 all four jobs SUCCESS (356 Core,98 A1,46 A2, browser/integration). [Protocol and acceptance matrix](research/SI_MH_0116_SEC_R2_X02E_INTEGRATED_CANDIDATE.md). Four new tests: actual target worker kills before/after durable receipt while unrelated memory completes; exact bound receipt/retry/regrant; stale epoch independent oracle and separate stale authority view injection. 50 expected A2, CI pending.
+- Fixed synthetic fixture, trusted local supervisor, no distributed recovery or generalized full-principal proof; conservative direct-session R1 and remaining finite gate blockers documented. Original variants, runtime/migrations/workflow/MCP/LEARN/main unchanged, G04/E1 gates unchanged. Both handoffs updated.
 

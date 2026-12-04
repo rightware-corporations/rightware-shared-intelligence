@@ -1461,6 +1461,12 @@ NEXT: observe new exact Actions logs for 283 tests and E1.1 runner plus R2/G01/M
 
 ---
 
+## SI-MH-0116 — TRUST X02E integrated scope and durable recovery (CI PENDING)
+- Base `develop@2f031e1b860f639a710e68c0c785dc85c0a1122e`, prior CI 47311675814 all four jobs SUCCESS (356 Core,98 A1,46 A2, browser/integration). [Protocol and acceptance matrix](research/SI_MH_0116_SEC_R2_X02E_INTEGRATED_CANDIDATE.md). Four new tests: actual target worker kills before/after durable receipt while unrelated memory completes; exact bound receipt/retry/regrant; stale epoch independent oracle and separate stale authority view injection. 50 expected A2, CI pending.
+- Fixed synthetic fixture, trusted local supervisor, no distributed recovery or generalized full-principal proof; conservative direct-session R1 and remaining finite gate blockers documented. Original variants, runtime/migrations/workflow/MCP/LEARN/main unchanged, G04/E1 gates unchanged. Both handoffs updated.
+
+---
+
 ## Modelo para cada NOVA entrada
 ### SI-MH-XXXX — [WORK / checkpoint]
 - Data UTC e Africa/Maputo; estado declarado: DECISÃO, PROPOSTA, IMPLEMENTADO, VALIDADO, FALHOU ou BLOQUEADO.

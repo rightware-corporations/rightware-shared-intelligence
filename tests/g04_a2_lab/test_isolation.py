@@ -518,6 +518,22 @@ class DatabaseIsolation(unittest.TestCase):
         from sec_r2_x02d import unknown_experiment
         unknown_experiment(self)
 
+    def test_47_sec_r2_x02e_scope_crash_before(self):
+        from sec_r2_x02e import crash_scope
+        crash_scope(self,"before")
+
+    def test_48_sec_r2_x02e_scope_crash_after(self):
+        from sec_r2_x02e import crash_scope
+        crash_scope(self,"after")
+
+    def test_49_sec_r2_x02e_epoch_oracle(self):
+        from sec_r2_x02e import epoch_probe
+        epoch_probe(self,False)
+
+    def test_50_sec_r2_x02e_epoch_stale_view(self):
+        from sec_r2_x02e import epoch_probe
+        epoch_probe(self,True)
+
 
 if __name__=="__main__":
     unittest.main(verbosity=2)
